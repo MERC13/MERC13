@@ -14,7 +14,7 @@ I build machine learning systems and test whether they really work. I study EECS
 <a href="https://conjecture-check.vercel.app"><img src="assets/conjecture-check.jpg" alt="Conjecture Check asks whether a claim was published or had a detail changed"></a>
 <h3><a href="https://conjecture-check.vercel.app">Conjecture Check</a></h3>
 <p>When an AI agent says nobody has published an idea, can you believe it? In a blinded test, Claude agents found the right paper for <b>14 of 15</b> published claims and wrongly matched <b>0 of 10</b> altered ones.</p>
-<p><a href="https://conjecture-check.vercel.app"><b>Play it live</b></a><br><sub>Python, Claude agents, Next.js</sub></p>
+<p><a href="https://conjecture-check.vercel.app"><b>Play it live</b></a> · <a href="https://github.com/MERC13/conjecture-check-public">Code</a><br><sub>Python, Claude agents, Next.js</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://cs-180-worlds.vercel.app"><img src="assets/worlds.jpg" alt="The Worlds video editor, with a restyled street scene and a timeline"></a>
