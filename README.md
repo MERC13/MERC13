@@ -4,7 +4,7 @@ I build machine learning systems and test whether they really work. I study EECS
 
 **Looking for Summer 2027 internships in ML, AI and software engineering.**
 
-[Website](https://merc13.github.io/personal-website/) · [Résumé](https://merc13.github.io/personal-website/assets/jonah-cha-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jonah-cha-7610a12b8/) · [jonah_cha@berkeley.edu](mailto:jonah_cha@berkeley.edu)
+[Website](https://merc13.github.io/) · [Résumé](https://merc13.github.io/assets/jonah-cha-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jonah-cha-7610a12b8/) · [jonah_cha@berkeley.edu](mailto:jonah_cha@berkeley.edu)
 
 ## Selected work
 
