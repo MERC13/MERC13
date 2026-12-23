@@ -52,7 +52,7 @@ I build machine learning systems and test whether they really work. I study EECS
 | Where | Role | What I worked on |
 |---|---|---|
 | **UC Berkeley** | Researcher | RNA foundation models, trained on AWS Trainium |
-| **UCSF** | Researcher | Rebuilding what people saw from fMRI, with accuracy above the state of the art; deep learning for clinical radiology |
+| **UCSF** | Researcher | Rebuilding what people saw from fMRI, with accuracy above the state of the art; knowledge graphs over health records to help radiologists |
 | **Mercor** | Machine Learning Engineer | Reinforcement learning, training data and evaluations for AI agents |
 | **Berkeley AI Research** | Researcher | CyberGym-E2E, with Dawn Song's group |
 | **Stoa USA** | Software Engineering Intern | [StoaHub](https://stoahub.org), a national web platform with 100,000+ user entries |
