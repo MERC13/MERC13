@@ -43,7 +43,7 @@ I build machine learning systems and test whether they really work. I study EECS
 
 - **[CyberGym-E2E](https://arxiv.org/abs/2606.04460)** (ICML 2026, co-author): a benchmark of 920 real vulnerabilities that tests whether AI agents can find, prove and patch them.
 - **[AttentionRetention](https://github.com/20ben/attentionretention)**: listens to a live lecture and quizzes you when a topic ends. I built the backend: FastAPI, Redis, Deepgram and three Claude agents.
-- **job-ledger** (code coming soon): a daily job-search agent that reports what it checked and estimates what it missed. Python, PostgreSQL, GitHub Actions, Next.js and the Claude API.
+- **[job-ledger](https://github.com/MERC13/job-ledger)**: a job-search agent that checks about 480 job boards every day, decides which postings fit, and estimates how many it never saw. Python, PostgreSQL, GitHub Actions, Next.js and the Claude API.
 - **[Steering a robot with words](https://github.com/MERC13/openpi/tree/steering-rl/steering_rl)**: 644 simulated episodes testing whether rewording an instruction helps a robot policy. It rarely does.
 - **[Deep-learning](https://github.com/MERC13/Deep-learning)**: GPT-2, Atari DQN, LoRA, GANs, agents and more.
 
@@ -53,7 +53,7 @@ I build machine learning systems and test whether they really work. I study EECS
 |---|---|---|
 | **UC Berkeley** | Researcher | RNA foundation models, trained on AWS Trainium |
 | **UCSF** | Researcher | Rebuilding what people saw from fMRI, with accuracy above the state of the art; knowledge graphs over health records to help radiologists |
-| **Mercor** | Machine Learning Engineer | Reinforcement learning, training data and evaluations for AI agents |
+| **Mercor** | Machine Learning Engineer | Training data and evaluations for reinforcement learning and post-training of AI agents |
 | **Berkeley AI Research** | Researcher | CyberGym-E2E, with Dawn Song's group |
-| **Stoa USA** | Software Engineering Intern | [StoaHub](https://stoahub.org), a national web platform with 100,000+ user entries |
-| **Uplevel Ops** | AI Consultant | Cloud AI agents for legal teams, with over $2 million in estimated client value |
+| **Stoa USA** | Software Engineering Intern | Full-stack features for [StoaHub](https://stoahub.org), a national web platform with 100,000+ user entries |
+| **Uplevel Ops** | AI Consultant | Cloud AI agents for legal teams, valued by clients at more than $2 million |
